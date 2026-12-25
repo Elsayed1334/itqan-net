@@ -250,7 +250,12 @@ img,video,iframe{max-width:100%}
 #grid .sechead{font-size:19px;margin:22px 0 10px;color:#0e7c7b;display:flex;align-items:center;gap:8px}
 #grid .sechead .n{font-size:13px;background:rgba(14,124,123,.12);color:#0e7c7b;border-radius:999px;padding:2px 9px;font-weight:700}
 #grid .sechead{grid-column:1/-1;width:100%}
-</style></head>
+</style><style>
+/* إخفاء حاويات الإعلانات الفاضية بدل ما تظهر كمستطيل فاضي */
+.adsx-slot:empty{display:none!important}
+.adsx:has(> .adsx-slot:empty){display:none!important}
+</style>
+</head>
 <body>
 
 
