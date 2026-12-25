@@ -246,7 +246,11 @@ img,video,iframe{max-width:100%}
   button,[role="button"],.btn,.chip,.tab,.more{min-height:44px}
 }
 </style>
-</head>
+<style id="secstyle">
+#grid .sechead{font-size:19px;margin:22px 0 10px;color:#0e7c7b;display:flex;align-items:center;gap:8px}
+#grid .sechead .n{font-size:13px;background:rgba(14,124,123,.12);color:#0e7c7b;border-radius:999px;padding:2px 9px;font-weight:700}
+#grid .sechead{grid-column:1/-1;width:100%}
+</style></head>
 <body>
 <!-- زر قناة مهنة على تلجرام | MIHNA Telegram button -->
 <div class="mihna-top"><a href="https://t.me/MIHNA870" target="_blank" rel="noopener" aria-label="قناة مهنة على تلجرام"><span class="mt-ic" aria-hidden="true">✈</span><span class="mt-ar" dir="rtl">قناة مهنة على تلجرام<span class="mt-sub"> — وظائف محاسبين كل يوم</span></span><span class="mt-en" dir="ltr">MIHNA jobs on Telegram<span class="mt-sub"> — new accounting jobs daily</span></span><span class="mt-go mt-ar" dir="rtl">· انضم ←</span><span class="mt-go mt-en" dir="ltr">· Join →</span></a></div>
@@ -301,35 +305,49 @@ html[lang="en"] .mihna-ch .mihna-en{display:inline}
 
 <script>
 var SITES = [
-  {key:'ifrs', name:'إتقان IFRS', en:'ITQAN IFRS', icon:'📘', url:'https://itqan-ifrs.com/',
+  {key:'cia', sec:'cert', name:'إتقان CIA', en:'ITQAN CIA', icon:'🛡️', url:'https://cia.itqan-ifrs.com/',
+   desc:'شهادة المراجع الداخلي المعتمد CIA: الأجزاء الثلاثة بشرح وأسئلة وملفات PDF، وخطة مذاكرة.'},
+  {key:'cma', sec:'cert', name:'إتقان CMA', en:'ITQAN CMA', icon:'📈', url:'https://cma.itqan-ifrs.com/',
+   desc:'شهادة الإدارة المحاسبية CMA: الجزء الأول والثاني بشرح وأمثلة وأسئلة تدريب.'},
+  {key:'cpa', sec:'cert', name:'إتقان CPA', en:'ITQAN CPA', icon:'🏛️', url:'https://cpa.itqan-ifrs.com/',
+   desc:'شهادة المحاسب العام المعتمد CPA: الأقسام الستة بشرح وأسئلة ومحاكي امتحان.'},
+  {key:'ifrs', sec:'cert', name:'إتقان IFRS', en:'ITQAN IFRS', icon:'📘', url:'https://itqan-ifrs.com/',
    desc:'شرح معايير IFRS و IAS بالعربي، مع أمثلة محلولة وأسئلة امتحانات سابقة، وواجهة عربي/إنجليزي ووضع ليلي.'},
-  {key:'calculators', name:'حاسبات المحاسبين', en:'CALCULATORS', icon:'🧮', url:'https://itqan-ifrs.com/site/tools/',
+  {key:'calculators', sec:'rest', name:'حاسبات المحاسبين', en:'CALCULATORS', icon:'🧮', url:'https://itqan-ifrs.com/site/tools/',
    desc:'حاسبات محاسبية موثّقة بالمعادلة والأساس النظامي: مكافأة نهاية الخدمة (نظام العمل)، الراتب الصافي والتأمينات، الزكاة، وضريبة القيمة المضافة في السعودية ومصر.'},
-  {key:'hesba', name:'حسبة', en:'HESBA', icon:'🧑‍💼', url:'https://hesba.itqan-ifrs.com/',
+  {key:'hesba', sec:'rest', name:'حسبة', en:'HESBA', icon:'🧑‍💼', url:'https://hesba.itqan-ifrs.com/',
    desc:'حاسبة الموظف: مكافأة نهاية الخدمة والراتب الصافي والتأمينات والإجازات والعمل الإضافي وحقوقك عند الاستقالة — السعودية ومصر، عربي/إنجليزي، وكل رقم مربوط بنص القانون ومصدره الرسمي.'},
-  {key:'standards', name:'صفحة لكل معيار', en:'STANDARDS', icon:'📑', url:'https://itqan-ifrs.com/site/standards/',
+  {key:'standards', sec:'rest', name:'صفحة لكل معيار', en:'STANDARDS', icon:'📑', url:'https://itqan-ifrs.com/site/standards/',
    desc:'صفحة مستقلة لكل معيار IFRS بالعربي: شرح مبسط، مثال عملي بالأرقام، القيد المحاسبي، والأخطاء الشائعة — IFRS 15 و16 و9 وIAS 2 و16 و19 و37 و21 و36 و40.'},
-  {key:'quiz', name:'إتقان Quiz', en:'ITQAN QUIZ', icon:'🧠', url:'https://quiz.itqan-ifrs.com/',
+  {key:'quiz', sec:'quiz', name:'إتقان Quiz', en:'ITQAN QUIZ', icon:'🧠', url:'https://quiz.itqan-ifrs.com/',
    desc:'بنك أسئلة تدريبية بأسلوب امتحانات IFRS و SOCPA (أكثر من ٨٠٠ سؤال)، امتحانات شاملة، تحدّي بين الزوار ولوحة ترتيب.'},
-  {key:'zomala', name:'زمالة الهيئة', en:'SOCPA', icon:'🎓', url:'https://zomala.itqan-ifrs.com/',
+  {key:'zomala', sec:'cert', name:'إتقان SOCPA', en:'SOCPA', icon:'🎓', url:'https://zomala.itqan-ifrs.com/',
    desc:'شرح مواد زمالة الهيئة الست بالعربي: ملخصات وشجرة فهم وأسئلة تدريب واختبارات تجريبية ودليل تسجيل وحجز.'},
-  {key:'mizan', name:'ميزان', en:'MIZAN', icon:'⚖️', url:'https://mizan.itqan-ifrs.com/',
+  {key:'mizan', sec:'rest', name:'ميزان', en:'MIZAN', icon:'⚖️', url:'https://mizan.itqan-ifrs.com/',
    desc:'١٠ موضوعات محاسبية، لكل موضوع درس وملخص و٣٠ سؤال (٣٠٠ سؤال)، وقاموس ٢٠٧ مصطلح محاسبي عربي/إنجليزي.'},
-  {key:'rafiq', name:'رفيق المحاسب', en:'RAFIQ', icon:'📊', url:'https://rafiq.itqan-ifrs.com/',
+  {key:'rafiq', sec:'rest', name:'رفيق المحاسب', en:'RAFIQ', icon:'📊', url:'https://rafiq.itqan-ifrs.com/',
    desc:'أدلة عملية (ضرائب وزكاة، موردين وعملاء، تكاليف، IFRS 15)، حاسبات مالية، وميزان مراجعة يطلع منه القوائم المالية.'},
-  {key:'podcast', name:'محاسبة على القهوة', en:'PODCAST', icon:'🎙️', url:'https://podcast.itqan-ifrs.com/',
+  {key:'podcast', sec:'podcast', name:'محاسبة على القهوة', en:'PODCAST', icon:'🎙️', url:'https://podcast.itqan-ifrs.com/',
    desc:'بودكاست عربي مبسّط لشرح المحاسبة ومعاييرها: مفاهيم أساسية، معايير IFRS، قيود وإقفال، زكاة وضرائب — ٢٩ حلقة.'}
 ];
 
 var grid=document.getElementById('grid');
-grid.innerHTML=SITES.map(function(s){
+var SECS=[['cert','الشهادات المهنية'],['quiz','إتقان كويز'],['podcast','محاسبة على القهوة'],['rest','مواقع الشبكة']];
+function cardHTML(s){
   return '<article class="card">'
     +'<div class="card-top"><div class="ic" aria-hidden="true">'+s.icon+'</div>'
     +'<h2>'+s.name+'<small dir="ltr">'+s.en+'</small></h2></div>'
     +'<p>'+s.desc+'</p>'
     +'<a class="open" href="'+s.url+'">افتح <span class="arr">←</span></a>'
   +'</article>';
+}
+grid.innerHTML=SECS.map(function(g){
+  var list=SITES.filter(function(s){return (s.sec||'rest')===g[0];});
+  if(!list.length) return '';
+  return '<h2 class="sechead">'+g[1]+' <span class="n">'+list.length+'</span></h2>'
+    +list.map(cardHTML).join('');
 }).join('');
+
 
 var foot=document.getElementById('netfoot');
 foot.innerHTML='<a href="https://network.itqan-ifrs.com/" style="color:#c9a227;text-decoration:none;font-weight:800">شبكة إتقان</a><span class="sep">·</span>'
