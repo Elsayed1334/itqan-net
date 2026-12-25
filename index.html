@@ -107,15 +107,15 @@ footer.net a:hover{text-decoration:underline}
 var SITES = [
   {key:'ifrs', name:'إتقان IFRS', en:'ITQAN IFRS', icon:'📘', url:'https://itqan-ifrs.com/',
    desc:'شرح معايير IFRS و IAS بالعربي، مع أمثلة محلولة وأسئلة امتحانات سابقة، وواجهة عربي/إنجليزي ووضع ليلي.'},
-  {key:'quiz', name:'إتقان Quiz', en:'ITQAN QUIZ', icon:'🧠', url:'https://elsayed1334.github.io/itqan-quiz/',
+  {key:'quiz', name:'إتقان Quiz', en:'ITQAN QUIZ', icon:'🧠', url:'https://quiz.itqan-ifrs.com/',
    desc:'بنك أسئلة تدريبية بأسلوب امتحانات IFRS و SOCPA (أكثر من ٨٠٠ سؤال)، امتحانات شاملة، تحدّي بين الزوار ولوحة ترتيب.'},
-  {key:'zomala', name:'زمالة الهيئة', en:'SOCPA', icon:'🎓', url:'https://elsayed1334.github.io/zomala/',
+  {key:'zomala', name:'زمالة الهيئة', en:'SOCPA', icon:'🎓', url:'https://zomala.itqan-ifrs.com/',
    desc:'شرح مواد زمالة الهيئة الست بالعربي: ملخصات وشجرة فهم وأسئلة تدريب واختبارات تجريبية ودليل تسجيل وحجز.'},
-  {key:'mizan', name:'ميزان', en:'MIZAN', icon:'⚖️', url:'https://elsayed1334.github.io/mizan/',
+  {key:'mizan', name:'ميزان', en:'MIZAN', icon:'⚖️', url:'https://mizan.itqan-ifrs.com/',
    desc:'١٠ موضوعات محاسبية، لكل موضوع درس وملخص و٣٠ سؤال (٣٠٠ سؤال)، وقاموس ٢٠٧ مصطلح محاسبي عربي/إنجليزي.'},
-  {key:'rafiq', name:'رفيق المحاسب', en:'RAFIQ', icon:'📊', url:'https://elsayed1334.github.io/rafiq/',
+  {key:'rafiq', name:'رفيق المحاسب', en:'RAFIQ', icon:'📊', url:'https://rafiq.itqan-ifrs.com/',
    desc:'أدلة عملية (ضرائب وزكاة، موردين وعملاء، تكاليف، IFRS 15)، حاسبات مالية، وميزان مراجعة يطلع منه القوائم المالية.'},
-  {key:'podcast', name:'محاسبة على القهوة', en:'PODCAST', icon:'🎙️', url:'https://elsayed1334.github.io/accounting-podcast/',
+  {key:'podcast', name:'محاسبة على القهوة', en:'PODCAST', icon:'🎙️', url:'https://podcast.itqan-ifrs.com/',
    desc:'بودكاست عربي مبسّط لشرح المحاسبة ومعاييرها: مفاهيم أساسية، معايير IFRS، قيود وإقفال، زكاة وضرائب — ٢٩ حلقة.'}
 ];
 
@@ -130,7 +130,7 @@ grid.innerHTML=SITES.map(function(s){
 }).join('');
 
 var foot=document.getElementById('netfoot');
-foot.innerHTML='<a href="https://elsayed1334.github.io/itqan-net/" style="color:#c9a227;text-decoration:none;font-weight:800">شبكة إتقان</a><span class="sep">·</span>'
+foot.innerHTML='<a href="https://network.itqan-ifrs.com/" style="color:#c9a227;text-decoration:none;font-weight:800">شبكة إتقان</a><span class="sep">·</span>'
   +SITES.map(function(s){return '<a href="'+s.url+'">'+s.name+'</a>';}).join('<span class="sep">·</span>');
 </script>
 </body>
